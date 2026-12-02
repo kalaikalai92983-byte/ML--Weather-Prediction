@@ -52,8 +52,8 @@ Note: The given dataset does not contain a separate Energy column. The tsr colum
 # Program to implement Random Forest Algorithm
 # for Weather Prediction
 
-# Developed by: Hema Ashvitha K
-# RegisterNumber: 212224020015
+# Developed by: KALAIMARAN I
+# RegisterNumber: 212225230120
 
 # Import required libraries
 import pandas as pd
